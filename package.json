@@ -1,0 +1,31 @@
+{
+  "name": "sasa",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SAP multi-app keep-alive monitor (Cloud Foundry API) as a Prisma Compute service",
+  "scripts": {
+    "build": "node --check _worker-keep.js && node --check server.js && node --check service.mjs && node --check module.mjs",
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@prisma/composer": "0.40.0",
+    "@prisma/composer-prisma-cloud": "0.40.0",
+    "@prisma/orm-postgres": "8.0.0-rc.25",
+    "arktype": "^2.2.3",
+    "effect": "4.1.4",
+    "pg": "^8.22.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.20.0",
+    "prisma": "8.0.0-rc.35"
+  },
+  "overrides": {
+    "effect": "4.1.4",
+    "@effect/platform-bun": "4.1.4",
+    "@effect/platform-node": "4.1.4",
+    "@effect/platform-node-shared": "4.1.4"
+  }
+}
